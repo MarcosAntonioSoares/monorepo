@@ -1,0 +1,21 @@
+{
+  "name": "@repo/rbac",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "main": "./src/index.ts",
+  "scripts": {
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@repo/config": "workspace:*"
+  },
+  "dependencies": {
+    "@casl/ability": "^6.0.0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@repo/api",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "PORT=3002 tsx watch src/index.ts --tsconfig ./tsconfig.json",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.11.0",
+    "@repo/config": "workspace:*"
+  },
+  "dependencies": {
+    "fastify": "^5.0.0",
+    "@fastify/cookie": "^10.0.0",
+    "@fastify/cors": "^10.0.0",
+    "fastify-plugin": "^4.5.0",
+    "better-auth": "^1.6.5",
+    "@better-auth/infra": "^0.2.4",
+    "@better-auth/prisma-adapter": "^1.6.2",
+    "@repo/database": "workspace:*",
+    "@repo/rbac": "workspace:*",
+    "zod": "^4.3.6"
+  }
+}
